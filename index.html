@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Eticod TV</title>
+<link rel="stylesheet" href="tv.css">
+</head>
+<body>
+<div class="shell">
+<header><div><p class="wordmark">ETICOD<span>.</span></p><p class="strap">INFORMACJE FIRMOWE</p></div><div class="header-end"><div class="clock"><strong id="clock">--:--</strong><span id="date"></span></div><div class="tvlogo" aria-label="Eticod TV"><svg viewBox="0 0 148 60" focusable="false" aria-hidden="true"><text x="2" y="46" fill="white" font-family="Arial,sans-serif" font-weight="bold" font-size="60">e</text><path d="M38 26q9-7 18 0m-20-8q12-10 24 0" stroke="#58dfcb" stroke-width="3" fill="none" stroke-linecap="round"/><text x="62" y="45" fill="white" font-family="Arial,sans-serif" font-weight="bold" font-size="45">TV</text></svg></div></div></header>
+<main id="stage">
+  <section id="pair" hidden><h2>Podłącz odtwarzacz</h2><label>Ekran <input id="pair-id" autocomplete="off"></label><label>Klucz <input id="pair-key" type="password" autocomplete="off"></label><button id="pair-go" type="button">Połącz</button><p id="pair-message"></p></section>
+  <div id="ambient" aria-hidden="true"></div>
+  <article id="text"><p id="tag">ETICOD TV</p><h1 id="title">Uruchamianie ekranu</h1><p id="body">Za chwilę pojawią się aktualne informacje.</p><div id="weather" hidden><div class="weather-icon" aria-hidden="true"><svg viewBox="0 0 120 100"><circle cx="76" cy="33" r="20" fill="#ffd672"/><path d="M27 77a16 16 0 0 1 0-32 23 23 0 0 1 43 3 15 15 0 1 1 6 29z" fill="#cfe9ff"/></svg></div><strong id="temperature"></strong><span id="weather-stamp"></span></div></article>
+  <div id="frame" hidden><img id="image" hidden alt=""><video id="video" muted playsinline preload="metadata" hidden></video><p id="caption" hidden></p></div>
+</main>
+<footer><div class="ticker"><b>ETICOD TV</b><div id="tape"><span id="tickerText"></span></div></div><div class="bottom"><span id="screen"></span><span id="position"></span><span id="status"></span></div></footer>
+</div>
+<script src="device-config.js"></script><script src="sha256.js"></script><script src="sync.js"></script><script src="tv.js"></script>
+</body></html>
