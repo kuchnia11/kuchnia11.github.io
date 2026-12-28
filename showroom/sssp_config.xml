@@ -2,7 +2,7 @@
 <widget>
     <ver>1.0.4</ver>
     <size>1024</size>
-    <widgetname>pilotTV</widgetname>
+    <widgetname>showroomms</widgetname>
     <webapplication>
         <startpage>index.html</startpage>
     </webapplication>
