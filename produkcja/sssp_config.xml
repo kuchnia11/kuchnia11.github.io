@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <widget>
-    <ver>1.0.4</ver>
+    <ver>1.0.5</ver>
     <size>1024</size>
-    <widgetname>produkcjams</widgetname>
+    <widgetname>produkcja</widgetname>
     <webapplication>
         <startpage>index.html</startpage>
     </webapplication>
